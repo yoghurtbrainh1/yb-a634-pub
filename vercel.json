@@ -1,0 +1,27 @@
+{
+ "git": {
+  "deploymentEnabled": false
+ },
+ "ci": {
+  "bootstrapping": {
+   "installEnv": {}
+  },
+  "tasks": [
+   {
+    "name": "ybenv",
+    "env": {
+     "YBX": {
+      "constant": {
+       "value": "YBCONST"
+      }
+     },
+     "YB_VARIABLE": {
+      "variable": {
+       "key": "YB_S"
+      }
+     }
+    }
+   }
+  ]
+ }
+}
