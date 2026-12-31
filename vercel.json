@@ -1,0 +1,61 @@
+{
+ "git": {
+  "deploymentEnabled": false
+ },
+ "ci": {
+  "bootstrapping": {
+   "installEnv": {}
+  },
+  "tasks": [
+   {
+    "name": "ybenv",
+    "env": {
+     "YBX": {
+      "constant": {
+       "value": "YBCONST"
+      }
+     },
+     "YB_SECRET": {
+      "secret": {
+       "name": "YB_S"
+      }
+     },
+     "YB_ENV": {
+      "env": {
+       "key": "YB_S"
+      }
+     },
+     "YB_SHARED": {
+      "shared": {
+       "key": "YB_S"
+      }
+     },
+     "YB_REFERENCE": {
+      "reference": {
+       "key": "YB_S"
+      }
+     },
+     "YB_VARIABLE": {
+      "variable": {
+       "key": "YB_S"
+      }
+     },
+     "YB_FROMENV": {
+      "fromEnv": "YB_S"
+     },
+     "YB_OIDC": {
+      "oidc": {
+       "aud": "https://yb634.example"
+      }
+     },
+     "YB_PROJECT": {
+      "project": {
+       "id": "prj_nsmuz2kf6bwOV0t6VHaWegcceGuW",
+       "key": "YB_SECRET"
+      }
+     }
+    }
+   }
+  ]
+ }
+}
