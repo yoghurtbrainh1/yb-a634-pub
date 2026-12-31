@@ -1,1 +1,1 @@
-{"name":"yb-a634-pub","private":true,"version":"1.0.0","scripts":{"build":"node build.mjs"}}
+{"name":"yb-a634-pub","private":true,"version":"1.0.0","packageManager":"yarn@4.9.2","workspaces":["packages/*"],"scripts":{"build":"node build.mjs"},"devDependencies":{"turbo":"^2"}}
