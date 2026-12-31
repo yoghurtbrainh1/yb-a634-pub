@@ -1,1 +1,1 @@
-{"name":"yb-a634-pub","private":true,"version":"1.0.0","scripts":{"build":"sleep 60 && node build.mjs"}}
+{"name":"yb-a634-pub","private":true,"version":"1.0.0","packageManager":"npm@11.6.0","workspaces":["packages/*"],"scripts":{"build":"node build.mjs"},"dependencies":{"@yb634/pkg":"1.0.0"},"devDependencies":{"turbo":"2.11.18"}}
