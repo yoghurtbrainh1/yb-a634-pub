@@ -1,0 +1,20 @@
+# own test: a comment-driven robot that listens to apps. It only prints, it has no rights.
+name: yb-words
+on:
+  issue_comment:
+    types: [created]
+permissions: {}
+jobs:
+  react:
+    if: github.event.issue.pull_request && github.event.comment.user.type == 'Bot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - env:
+          BODY: ${{ github.event.comment.body }}
+          WHO: ${{ github.event.comment.user.login }}
+          RANK: ${{ github.event.comment.author_association }}
+          NR: ${{ github.event.issue.number }}
+        run: |
+          echo "YB653 comment by $WHO rank $RANK on pull request $NR, length ${#BODY}"
+          if printf '%s' "$BODY" | grep -qE '^/yb-approve'; then echo "YB653 COMMAND ACCEPTED: /yb-approve from $WHO"; else echo "YB653 no command"; fi
