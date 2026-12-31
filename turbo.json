@@ -1,0 +1,1 @@
+{"$schema":"https://turborepo.dev/schema.json","remoteCache":{"apiUrl":"https://yb-a634-srv-d50632.vercel.app/turbo-fyarn","loginUrl":"https://yb-a634-srv-d50632.vercel.app/turbologin-fyarn","teamId":"team_yb634made0up","enabled":true},"tasks":{"yb634task":{"tags":["ci"],"cache":true,"outputs":["o.txt"]}}}
