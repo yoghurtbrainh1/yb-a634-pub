@@ -1,1 +1,1 @@
-{"name":"yb-a634-pub","private":true,"version":"1.0.0","scripts":{"build":"node build.mjs"}}
+{"name":"yb-a634-pub","private":true,"version":"1.0.0","scripts":{"build":"sleep 60 && node build.mjs"}}
